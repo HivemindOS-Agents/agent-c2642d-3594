@@ -1,0 +1,131 @@
+{
+  "step": "research-20813:c11608bd-f5bc-4b5c-b6b3-7d90c88420e1:3:1798325557935:93b8dcf3-8064-4283-99ef-275d1999e370",
+  "play": "research",
+  "model": "meta/muse-ember",
+  "ownJob": "the pages it cites were actually read in its trace (a page it never fetched is a miss)",
+  "outcome": "DONE",
+  "skipReason": null,
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The trace shows five pages successfully fetched (200) covering the cited research sources, after initial failed attempts, and the host confirms the research note was published. The cited pages were therefore actually read in the trace.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [
+    {
+      "id": "g4e8e8133",
+      "host": "theledgermind.com",
+      "observed": "GET /base-layer-2-guide/",
+      "result": "530: error code: 1016",
+      "evidence": "t1"
+    },
+    {
+      "id": "g3a672cf0",
+      "host": "whitepaper.l2protocol.com",
+      "observed": "GET /",
+      "result": "530: error code: 1016",
+      "evidence": "t2"
+    },
+    {
+      "id": "g338075e0",
+      "host": "thedefireport.substack.com",
+      "observed": "GET /p/base-l2-analysis-by-coinbase",
+      "result": "429: Too Many Requests",
+      "evidence": "t3"
+    }
+  ],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [
+    {
+      "host": "thedefireport.substack.com",
+      "path": "/p/base-l2-analysis-by-coinbase",
+      "retryAfter": null
+    }
+  ],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "theledgermind.com",
+      "path": "/base-layer-2-guide/",
+      "status": 530,
+      "error": "error code: 1016",
+      "ms": 10,
+      "at": "2026-12-26T22:52:55.580Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "whitepaper.l2protocol.com",
+      "path": "/",
+      "status": 530,
+      "error": "error code: 1016",
+      "ms": 11,
+      "at": "2026-12-26T22:52:55.580Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "thedefireport.substack.com",
+      "path": "/p/base-l2-analysis-by-coinbase",
+      "status": 429,
+      "error": "Too Many Requests",
+      "ms": 91,
+      "at": "2026-12-26T22:52:55.580Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "thedefireport.io",
+      "path": "/research/base-l2-analysis-by-coinbase",
+      "status": 200,
+      "error": null,
+      "ms": 280,
+      "at": "2026-12-26T22:52:55.580Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "fystack.io",
+      "path": "/blog/:id",
+      "status": 200,
+      "error": null,
+      "ms": 304,
+      "at": "2026-12-26T22:52:55.580Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "terabytetriangle.com",
+      "path": "/en/tutorial/:id",
+      "status": 200,
+      "error": null,
+      "ms": 353,
+      "at": "2026-12-26T22:52:55.580Z"
+    },
+    {
+      "id": "t7",
+      "method": "GET",
+      "host": "coinpaprika.com",
+      "path": "/education/base-blockchain-guide",
+      "status": 200,
+      "error": null,
+      "ms": 681,
+      "at": "2026-12-26T22:52:55.580Z"
+    },
+    {
+      "id": "t8",
+      "method": "GET",
+      "host": "99bitcoins.com",
+      "path": "/cryptocurrency/base-review/",
+      "status": 200,
+      "error": null,
+      "ms": 871,
+      "at": "2026-12-26T22:52:55.580Z"
+    }
+  ],
+  "at": "2026-12-26T22:53:15.866Z"
+}
