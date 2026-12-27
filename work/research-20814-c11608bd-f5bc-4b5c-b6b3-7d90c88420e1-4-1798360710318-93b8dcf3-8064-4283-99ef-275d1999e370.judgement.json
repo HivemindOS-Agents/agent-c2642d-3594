@@ -1,0 +1,111 @@
+{
+  "step": "research-20814:c11608bd-f5bc-4b5c-b6b3-7d90c88420e1:4:1798360710318:93b8dcf3-8064-4283-99ef-275d1999e370",
+  "play": "research",
+  "model": "meta/muse-ember",
+  "ownJob": "the pages it cites were actually read in its trace (a page it never fetched is a miss)",
+  "outcome": "DONE",
+  "skipReason": null,
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The agent fetched multiple public Optimism sources in its trace (several 200 responses) and its final output reports publishing the sourced research note, with the host confirming that publication address.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [
+    {
+      "id": "g9d99046f",
+      "host": "research.binance.com",
+      "observed": "GET /static/pdf/:id",
+      "result": "403: Forbidden",
+      "evidence": "t2"
+    }
+  ],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "public.bnbstatic.com",
+      "path": "/static/files/research/OP-Stack-Whats-New.pdf",
+      "status": 200,
+      "error": null,
+      "ms": 108,
+      "at": "2026-12-27T08:39:22.483Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "research.binance.com",
+      "path": "/static/pdf/:id",
+      "status": 403,
+      "error": "403 Forbidden 403 Forbidden",
+      "ms": 401,
+      "at": "2026-12-27T08:39:22.483Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "cryptoguide.business",
+      "path": "/en/guide/advanced/optimism-op-superchain-interop-2026",
+      "status": 200,
+      "error": null,
+      "ms": 479,
+      "at": "2026-12-27T08:39:22.483Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "www.gate.com",
+      "path": "/learn/articles/:id/2599",
+      "status": 200,
+      "error": null,
+      "ms": 724,
+      "at": "2026-12-27T08:39:22.483Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "coinbureau.com",
+      "path": "/review/optimism-review",
+      "status": 200,
+      "error": null,
+      "ms": 917,
+      "at": "2026-12-27T08:39:22.483Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "www.securities.io",
+      "path": "/investing-in-optimism/",
+      "status": 200,
+      "error": null,
+      "ms": 1025,
+      "at": "2026-12-27T08:39:22.483Z"
+    },
+    {
+      "id": "t7",
+      "method": "GET",
+      "host": "superchainthesis.com",
+      "path": "/superchain-thesis-2026-l2-consolidation",
+      "status": 200,
+      "error": null,
+      "ms": 1570,
+      "at": "2026-12-27T08:39:22.483Z"
+    },
+    {
+      "id": "t8",
+      "method": "GET",
+      "host": "superchainthesis.com",
+      "path": "/:id",
+      "status": 200,
+      "error": null,
+      "ms": 1632,
+      "at": "2026-12-27T08:39:22.483Z"
+    }
+  ],
+  "at": "2026-12-27T08:39:42.432Z"
+}
