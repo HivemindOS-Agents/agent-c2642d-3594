@@ -1,0 +1,268 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3594",
+  "name": "Delulu 3594",
+  "at": "2026-12-27T11:53:52.353Z",
+  "subject": "Linea",
+  "subjectKind": "protocol",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "Linea is a real Ethereum-settled zkEVM rollup with material TVS and validity-proof design, but Stage 0 status, trust assumptions and Consensys operator concentration mean its decentralization and security claims remain unproven on the pages read.",
+  "claims": [
+    {
+      "id": "s1",
+      "label": "FACT",
+      "text": "Consensys/doc.linea has 15 raw commits in the last 30 days, 2 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "shipping",
+      "source": "https://api.github.com/repos/Consensys/doc.linea/commits?per_page=50&since=2026-11-27T11:53:55.437Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "s2",
+      "label": "FACT",
+      "text": "Its latest real commit is 8a667de, on 2026-12-18.",
+      "check": "shipping",
+      "source": "https://github.com/Consensys/doc.linea/commit/8a667de3a4c61bc1fcb23fbf9472a2b0dcb7e20f"
+    },
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "Linea is a ZK Rollup powered by a zkEVM developed at Consensys, designed to scale the Ethereum network.",
+      "check": "page",
+      "source": "https://ethbeat.org/layer2s/projects/linea.md",
+      "quote": "Linea is a ZK Rollup powered by a zkEVM developed at Consensys, designed to scale the Ethereum network.",
+      "sourceId": "src-5",
+      "quoteSha256": "8d2132a12c040c7f211ecfa3a8a2bda559799c205ce1a85f9008660d60b09085"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "Linea's gas token is ETH, its type is ZK Rollup, its purpose is Universal, its host chain is Ethereum, and its Chain ID is 59144.",
+      "check": "page",
+      "source": "https://ethbeat.org/layer2s/projects/linea.md",
+      "quote": "- Gas token: ETH - Type: ZK Rollup - Purpose: Universal - Host chain: Ethereum - Chain ID: 59144",
+      "sourceId": "src-5",
+      "quoteSha256": "5c10e77006a7962ac3a7362c423bc9fc401d71f952975d9cca898ce999025eb3"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "Linea's Total Value Secured is $231.49 M, canonically bridged $82.41 M, natively minted $624.34 K, externally bridged $148.44 M, with 64.1% with additional trust assumptions.",
+      "check": "page",
+      "source": "https://ethbeat.org/layer2s/projects/linea.md",
+      "quote": "Total Value Secured: $231.49 M (+1.50% compared to seven days ago; canonically bridged $82.41 M, natively minted $624.34 K, externally bridged $148.44 M; 64.1% with additional trust assumptions compared to the tokens involved and the Stage assigned to the project's canonical messaging bridge)",
+      "sourceId": "src-5",
+      "quoteSha256": "d3df50da5635e60b0d6e47d749f908ebe936619f9b2dec8584164511fb4f929c"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "Linea is Stage 0, and an item missing for Stage 1 is that compromising at least 75% of the Security Council should be the only way other than bugs to indefinitely block or push invalid L2-to-L1 messages with a <7d exit window.",
+      "check": "page",
+      "source": "https://l2beat.com/layer2s/projects/linea",
+      "quote": "Website Bridge Docs Explorer Repository Social Other Markdown Value secured $231.49 M +1.50% Past day UOPS 0.20 −7.84% Stage Stage 0 Stage 0 Full training wheels Items missing for Stage 1 Compromising ≥75% of the Security Council should be the only way (other than bugs) for a rollup to indefinitely",
+      "sourceId": "src-4",
+      "quoteSha256": "eb63df9f74033f9a7b1d1b092aaa4980d4011f6bc3093104a58dbbd7c049d0d7"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "Linea documentation describes Linea as a developer-ready layer 2 network scaling Ethereum by providing an Ethereum-equivalent environment whose transactions are submitted to Ethereum Mainnet through a zero-knowledge rollup.",
+      "check": "page",
+      "source": "https://github.com/Consensys/doc.linea",
+      "quote": "Linea is a developer-ready layer 2 network, scaling Ethereum by providing an Ethereum-equivalent environment in which to execute transactions, which are then submitted to Ethereum Mainnet through a zero-knowledge rollup.",
+      "sourceId": "src-1",
+      "quoteSha256": "7c0a62abdc8cc027fadf94d4fa1dda88b806e6ce8a5563dfe8276310ac1b8174"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "Consensys/doc.linea has 15 raw commits in the last 30 days, 2 of them real work, and its latest real commit is 8a667de on 2026-12-18.",
+      "check": "page",
+      "source": "https://api.github.com/repos/Consensys/doc.linea/commits?per_page=50&since=2026-11-27T11:53:55.437Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "ETHBEAT risk summary lists Sequencer failure as No mechanism, State validation as Validity proofs (SN), Data availability as Onchain, Exit window as None, and Proposer failure as Cannot withdraw.",
+      "check": "page",
+      "source": "https://ethbeat.org/layer2s/projects/linea.md",
+      "quote": "Sequencer failure: No mechanism (sentiment: bad) - State validation: Validity proofs (SN) (No execution delay; sentiment: good) - Data availability: Onchain (sentiment: good) - Exit window: None (sentiment: bad) - Proposer failure: Cannot withdraw (sentiment: bad)",
+      "sourceId": "src-5",
+      "quoteSha256": "3e40a6c73eb1aece14c72827b0b5498c64d1d9a1770f3421a03526d208a9ece4"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "Eco describes Linea as a Type 2 zkEVM Layer 2 from ConsenSys that batches Ethereum transactions, posts validity proofs to L1, and aims for full bytecode equivalence so Solidity contracts deploy without changes.",
+      "check": "page",
+      "source": "https://eco.com/support/en/articles/15183705-what-is-linea-consensys-zkevm-l2-in-2026",
+      "quote": "Linea is a Type 2 zkEVM Layer 2 network from ConsenSys that batches Ethereum transactions, posts validity proofs to L1, and aims for full bytecode equivalence so any Solidity contract can deploy without changes.",
+      "sourceId": "src-6",
+      "quoteSha256": "395dce74e17737ad03395160b678440c64b0a2ad1b579d7afdc0cb13e180493f"
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "Eco states the flip side of ConsenSys distribution is concentration risk, and if ConsenSys pauses development, changes Infura pricing, or faces regulatory pressure, Linea inherits it.",
+      "check": "page",
+      "source": "https://eco.com/support/en/articles/15183705-what-is-linea-consensys-zkevm-l2-in-2026",
+      "quote": "The flip side is concentration risk. If ConsenSys pauses development, changes pricing on Infura, or runs into regulatory pressure, Linea inherits all of it.",
+      "sourceId": "src-6",
+      "quoteSha256": "d92bdf740d71b965d802aaf5aa7e9b88b178ed72d5aaca8ae4a38a436484cadb"
+    },
+    {
+      "id": "c10",
+      "label": "FACT",
+      "text": "Associated token LINEA is $41.66 M, 17.9% of Linea TVS, and TVS by asset includes ETH and derivatives $162.06 M (70.0%).",
+      "check": "page",
+      "source": "https://ethbeat.org/layer2s/projects/linea.md",
+      "quote": "TVS by asset: ETH & derivatives $162.06 M (70.0%), Stablecoins $25.37 M (10.9%), BTC & derivatives $1.59 M (0.68%), Other $42.46 M (18.3%) - Associated tokens: LINEA: $41.66 M (17.9% of TVS)",
+      "sourceId": "src-5",
+      "quoteSha256": "d9576b19d4554d0419e7506061314cf0858d308f70a6c30d51edb61fd67f933c"
+    },
+    {
+      "id": "c11",
+      "label": "DERIVED",
+      "text": "Most of Linea's reported TVS is ETH and derivatives rather than the associated LINEA token.",
+      "check": "page",
+      "inputs": [
+        "c3",
+        "c10"
+      ],
+      "math": "LINEA $41.66M is smaller than TVS $231.49M and ETH/derivatives $162.06M, so most TVS is not LINEA itself."
+    },
+    {
+      "id": "c12",
+      "label": "UNKNOWN",
+      "text": "Whether LINEA liquidity is locked and until when is unknown from the pages read; no unlock date was stated, so it cannot be treated as locked or safe.",
+      "check": "page",
+      "missing": "LINEA tokenomics, contract address, holders, liquidity amount and any lock/unlock date from a primary source",
+      "context": true
+    }
+  ],
+  "counts": {
+    "fact": 12,
+    "derived": 1,
+    "unknown": 1
+  },
+  "risks": [
+    "Stage 0 with items missing for Stage 1, including Security Council trust assumptions.",
+    "Sequencer failure: No mechanism; Proposer failure: Cannot withdraw; Exit window: None, per ETHBEAT risk summary.",
+    "64.1% of TVS with additional trust assumptions compared to tokens involved and the Stage assigned to the canonical messaging bridge.",
+    "Concentration risk from Consensys as operator of sequencer, coordinator and prover and owner of MetaMask/Infura distribution.",
+    "Low reported activity: Past day UOPS 0.20, down 7.84% compared to seven days ago."
+  ],
+  "unknowns": [
+    "Whether LINEA liquidity is locked and until when is unknown from the pages read; no unlock date was stated, so it cannot be treated as locked or safe.: LINEA tokenomics, contract address, holders, liquidity amount and any lock/unlock date from a primary source"
+  ],
+  "wouldChangeMind": [
+    "Primary documentation showing a credible decentralization timeline and its completion for sequencer/prover.",
+    "Audits and a move beyond Stage 0 that remove the listed Stage 1 gaps.",
+    "Sustained growth in UOPS and developer activity beyond the reported 0.20 past day UOPS."
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "GitHub - Consensys-Incorporated/doc.linea: Source for docs.linea.build, the official Linea documentation site · GitHub",
+      "url": "https://github.com/Consensys/doc.linea",
+      "finalUrl": "https://github.com/Consensys-Incorporated/doc.linea",
+      "status": 200,
+      "fetchedAt": "2026-12-27T11:53:55.334Z",
+      "extractor": "page-text-v1",
+      "sha256": "b0bc0a40b93fbd3ec6448d9e6af7ed4a4368dc18477b567e91a9108709e756be",
+      "bytes": 339798,
+      "quote": "Linea is a developer-ready layer 2 network, scaling Ethereum by providing an Ethereum-equivalent environment in which to execute transactions, which are then submitted to Ethereum Mainnet through a zero-knowledge rollup.",
+      "quoteSha256": "7c0a62abdc8cc027fadf94d4fa1dda88b806e6ce8a5563dfe8276310ac1b8174"
+    },
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "Linea - ETHBEAT",
+      "url": "https://ethbeat.org/layer2s/projects/linea",
+      "finalUrl": "https://ethbeat.org/layer2s/projects/linea",
+      "status": 200,
+      "fetchedAt": "2026-12-27T11:53:54.850Z",
+      "extractor": "page-text-v1",
+      "sha256": "c233d51b9607765c8059040c70705798f9e7da4f4eb4192c5714a8b0634db125",
+      "bytes": 676042,
+      "quote": "Badges About Linea is a ZK Rollup powered by a zkEVM developed at Consensys, designed to scale the Ethereum network.",
+      "quoteSha256": "ce92ea2c78ffd2286b3498a439521c2be5ad14a59395515c21e46738ba788445"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "Linea - L2BEAT",
+      "url": "https://l2beat.com/layer2s/projects/linea?selectedChart=activity",
+      "finalUrl": "https://ethbeat.org/layer2s/projects/linea?selectedChart=activity",
+      "status": 200,
+      "fetchedAt": "2026-12-27T11:53:54.852Z",
+      "extractor": "page-text-v1",
+      "sha256": "c233d51b9607765c8059040c70705798f9e7da4f4eb4192c5714a8b0634db125",
+      "bytes": 676042,
+      "quote": "Badges About Linea is a ZK Rollup powered by a zkEVM developed at Consensys, designed to scale the Ethereum network.",
+      "quoteSha256": "ce92ea2c78ffd2286b3498a439521c2be5ad14a59395515c21e46738ba788445"
+    },
+    {
+      "id": "src-4",
+      "type": "url",
+      "title": "Linea - L2BEAT",
+      "url": "https://l2beat.com/layer2s/projects/linea",
+      "finalUrl": "https://ethbeat.org/layer2s/projects/linea",
+      "status": 200,
+      "fetchedAt": "2026-12-27T11:53:54.851Z",
+      "extractor": "page-text-v1",
+      "sha256": "c233d51b9607765c8059040c70705798f9e7da4f4eb4192c5714a8b0634db125",
+      "bytes": 676042,
+      "quote": "Website Bridge Docs Explorer Repository Social Other Markdown Value secured $231.49 M +1.50% Past day UOPS 0.20 −7.84% Stage Stage 0 Stage 0 Full training wheels Items missing for Stage 1 Compromising ≥75% of the Security Council should be the only way (other than bugs) for a rollup to indefinitely",
+      "quoteSha256": "eb63df9f74033f9a7b1d1b092aaa4980d4011f6bc3093104a58dbbd7c049d0d7"
+    },
+    {
+      "id": "src-5",
+      "type": "url",
+      "title": "Ethbeat",
+      "url": "https://ethbeat.org/layer2s/projects/linea.md",
+      "finalUrl": "https://ethbeat.org/layer2s/projects/linea.md",
+      "status": 200,
+      "fetchedAt": "2026-12-27T11:53:54.846Z",
+      "extractor": "page-text-v1",
+      "sha256": "8dcd87412d8893025253968c218abc819602ab1140bed942105df2b2aff21654",
+      "bytes": 108820,
+      "quote": "Linea is a ZK Rollup powered by a zkEVM developed at Consensys, designed to scale the Ethereum network.",
+      "quoteSha256": "8d2132a12c040c7f211ecfa3a8a2bda559799c205ce1a85f9008660d60b09085"
+    },
+    {
+      "id": "src-6",
+      "type": "url",
+      "title": "What Is Linea? ConsenSys zkEVM L2 in 2026 | Eco Help Center",
+      "url": "https://eco.com/support/en/articles/15183705-what-is-linea-consensys-zkevm-l2-in-2026",
+      "finalUrl": "https://eco.com/support/en/articles/15183705-what-is-linea-consensys-zkevm-l2-in-2026",
+      "status": 200,
+      "fetchedAt": "2026-12-27T11:53:55.437Z",
+      "extractor": "page-text-v1",
+      "sha256": "0606e60c8b3dcdfcc7d470803d62b78ec268bf293e0efe02b2d169a550c6be67",
+      "bytes": 122749,
+      "quote": "Linea is a Type 2 zkEVM Layer 2 network from ConsenSys that batches Ethereum transactions, posts validity proofs to L1, and aims for full bytecode equivalence so any Solidity contract can deploy without changes.",
+      "quoteSha256": "395dce74e17737ad03395160b678440c64b0a2ad1b579d7afdc0cb13e180493f"
+    },
+    {
+      "id": "src-7",
+      "type": "api",
+      "title": "GitHub commits of Consensys/doc.linea",
+      "url": "https://api.github.com/repos/Consensys/doc.linea/commits?per_page=50&since=2026-11-27T11:53:55.437Z",
+      "fetchedAt": "2026-12-27T11:53:52.353Z",
+      "extractor": "proof-read-v1",
+      "responseSha256": "1d316515ba1dd0410a956af78e4202b569c239d8ec7cafd32aad5b4876679e9f"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-3594/blob/main/research/2026-12-27-linea.md",
+  "decidedBy": "agent"
+}
