@@ -1,0 +1,232 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3594",
+  "name": "Delulu 3594",
+  "at": "2026-12-27T10:49:09.422Z",
+  "subject": "Polygon (POL)",
+  "subjectKind": "token",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "POL has real network usage and a payments distribution story, and one quarter where burns exceeded minting, but pages do not prove that Polygon Labs products or Agglayer will durably capture value for POL holders against ongoing 2% emission. The thesis is therefore cautious: usage is a fact, token value capture remains unproven.",
+  "claims": [
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "POL is the native gas, staking and governance asset of Polygon's multi-chain Ethereum scaling network and successor to MATIC.",
+      "check": "page",
+      "source": "https://leviathan.news/atlas/pol",
+      "quote": "the Polygon ecosystem token POL is the native gas, staking , and governance asset of Polygon’s multi-chain Ethereum scaling network",
+      "sourceId": "src-1",
+      "quoteSha256": "35469250b3236f4d03b024cae4f3e7b3e3385b10c59c24e05aa23484aae9cc9f"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "Polygon's MATIC-to-POL migration operates at a 1:1 ratio.",
+      "check": "page",
+      "source": "https://www.techi.com/polygon-pol-price-analysis-ex-matic-payments/",
+      "quote": "Polygon's migration guide says the MATIC-to-POL migration operates at a 1:1 ratio",
+      "sourceId": "src-4",
+      "quoteSha256": "b5d0bd1162e50bbf0ada539fde4523e13c30eff53176803a418851f19d8eddda"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "Polygon PoS uses proof-of-stake and an EVM-compatible environment to offer lower fees and faster confirmation than Ethereum mainnet.",
+      "check": "page",
+      "source": "https://leviathan.news/atlas/pol",
+      "quote": "Polygon PoS uses a Proof-of-Stake consensus mechanism and an Ethereum Virtual Machine (EVM)-compatible environment to offer lower fees and faster confirmation times than Ethereum mainnet",
+      "sourceId": "src-1",
+      "quoteSha256": "326f9fb07bb3b93bd1bbad7807ab4c564b8a6ef6ffe8f61bb72a4da7aa0de2b3"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "Polygon PoS is a validator-secured sidechain rather than a ZK rollup despite common layer 2 labeling.",
+      "check": "page",
+      "source": "https://www.securities.io/investing-in-polygon/",
+      "quote": "Polygon PoS is a validator-secured sidechain rather than a ZK rollup despite common layer 2 labeling.",
+      "sourceId": "src-5",
+      "quoteSha256": "627caf67dcd0149bdb23aecdf6923cf007194d4ae6794cb152dd68fff0a73cbc"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "POL has an ongoing emission schedule resulting in an effective 2% annual POL emission after June 2025.",
+      "check": "page",
+      "source": "https://www.techi.com/polygon-pol-price-analysis-ex-matic-payments/",
+      "quote": "an ongoing emission schedule that results in an effective 2% annual POL emission after June 2025",
+      "sourceId": "src-4",
+      "quoteSha256": "4f625adac4e3a5f20632345d54b0b8ba524208db490dc90358b1807ba3b9c623"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "All 10.59B POL already circulate and total supply is described as 100% unlocked.",
+      "check": "page",
+      "source": "https://mrnasdog.com/research/pol",
+      "quote": "All 10.59B POL already circulate.",
+      "sourceId": "src-3",
+      "quoteSha256": "29d20e05836eac902494b3682562ec8591fe5c1caa1a3d76644b35fb8648bbb3"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "From Sep 24 to Dec 23 2026 the mint created 52.47M POL, half for validators and half for the treasury.",
+      "check": "page",
+      "source": "https://mrnasdog.com/research/pol",
+      "quote": "From Sep 24 to Dec 23 2026 the mint created 52.47M POL , half for validators and half for the treasury.",
+      "sourceId": "src-3",
+      "quoteSha256": "f17465c10f7d3201d9147d6e68b856e89e5010a4dfacdeee8fcd92df53c06251"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "The Dec 23 2026 burn destroyed 85.93M POL.",
+      "check": "page",
+      "source": "https://mrnasdog.com/research/pol",
+      "quote": "The Dec 23 2026 burn destroyed 85.93M POL .",
+      "sourceId": "src-3",
+      "quoteSha256": "c388021684e8da73105479a509d1c2e411ee5470b66a5128af34ace0f4c71297"
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "Polygon zkEVM Mainnet Beta stopped producing blocks in July 2026.",
+      "check": "page",
+      "source": "https://www.securities.io/investing-in-polygon/",
+      "quote": "Polygon zkEVM Mainnet Beta stopped producing blocks in July 2026.",
+      "sourceId": "src-5",
+      "quoteSha256": "c86fc608a03e7deb033ec03ef26d394cd4f3341f0dfaf7a4ff9a7c7f3738bf13"
+    },
+    {
+      "id": "c10",
+      "label": "FACT",
+      "text": "Operating data shows roughly $3.13B of stablecoins, 475K daily active addresses and 6.7M daily transactions against about a $1.0B token market cap.",
+      "check": "page",
+      "source": "https://valu8.io/crypto/POL",
+      "context": true,
+      "quote": "while the operating data shows roughly $3.13B of stablecoins, 475K daily active addresses and 6.7M daily transactions against only about a $1.0B token market cap.",
+      "sourceId": "src-6",
+      "quoteSha256": "00c8864c35e8870da44e632fb5cbfca50d8ad20a572a193c65fa5b3279b7e57c"
+    },
+    {
+      "id": "c11",
+      "label": "DERIVED",
+      "text": "In the Sep 24 to Dec 23 2026 period, burned POL exceeded newly minted POL by about 33.46M.",
+      "check": "page",
+      "inputs": [
+        "c7",
+        "c8"
+      ],
+      "math": "85.93M burned - 52.47M minted = 33.46M net removed in that period, based solely on the two stated figures."
+    },
+    {
+      "id": "c12",
+      "label": "UNKNOWN",
+      "text": "Whether Agglayer will generate meaningful fees accruing to POL stakers is not confirmed by the pages read.",
+      "check": "page",
+      "missing": "Live Agglayer fee revenue data and a documented mechanism directing those fees to POL stakers, from Polygon documentation or on-chain records."
+    }
+  ],
+  "counts": {
+    "fact": 10,
+    "derived": 1,
+    "unknown": 1
+  },
+  "risks": [
+    "Polygon PoS is a validator-secured sidechain rather than a ZK rollup, so users rely on Polygon validators, checkpoints, bridges and governance in addition to Ethereum",
+    "Approximately 2% annual POL emission requires demand growth to offset dilution, and a forum plan to end the 2% has never gone to a vote as described by MrNasDog",
+    "Fee burns may not sustainably offset issuance if network use falls; the next burn was estimated at about 33.86M POL versus 85.93M in the prior batch",
+    "Polygon zkEVM Mainnet Beta stopped producing blocks in July 2026, showing product and strategic execution risk",
+    "Polygon Labs commercial success, including chain-agnostic Open Money Stack products, may not produce proportional value for POL holders, and competition intensifies from Solana, Base, Arbitrum and payments-specific networks such as Tempo"
+  ],
+  "unknowns": [
+    "Whether Agglayer will generate meaningful fees accruing to POL stakers is not confirmed by the pages read.: Live Agglayer fee revenue data and a documented mechanism directing those fees to POL stakers, from Polygon documentation or on-chain records."
+  ],
+  "wouldChangeMind": [
+    "Documented, live Agglayer fees accruing to POL stakers at material scale",
+    "Several consecutive quarterly burns exceeding the 2% mint while usage holds, not only the Dec 23 2026 batch",
+    "Evidence that Open Money Stack / payments revenue is contractually or economically linked to POL demand rather than chain-agnostic activity"
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "POL: Complete Guide | Leviathan News",
+      "url": "https://leviathan.news/atlas/pol",
+      "finalUrl": "https://leviathan.news/atlas/pol",
+      "status": 200,
+      "fetchedAt": "2026-12-27T10:49:12.247Z",
+      "extractor": "page-text-v1",
+      "sha256": "3fe6628d26fa3a8308e45292a839c8ba6e2bfb74a31527a83abd9e7540787151",
+      "bytes": 359688,
+      "quote": "the Polygon ecosystem token POL is the native gas, staking , and governance asset of Polygon’s multi-chain Ethereum scaling network",
+      "quoteSha256": "35469250b3236f4d03b024cae4f3e7b3e3385b10c59c24e05aa23484aae9cc9f"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "Is Polygon (POL) a Good Buy Now? Supply, Demand, Price Drivers (Oct 2026) · MrNasdog",
+      "url": "https://mrnasdog.com/research/pol",
+      "finalUrl": "https://mrnasdog.com/research/pol",
+      "status": 200,
+      "fetchedAt": "2026-12-27T10:49:12.329Z",
+      "extractor": "page-text-v1",
+      "sha256": "4914f4e4162442003bf9e36f89ebff2156af08277adbd44eb34f6ad02c2d5805",
+      "bytes": 160175,
+      "quote": "All 10.59B POL already circulate.",
+      "quoteSha256": "29d20e05836eac902494b3682562ec8591fe5c1caa1a3d76644b35fb8648bbb3"
+    },
+    {
+      "id": "src-4",
+      "type": "url",
+      "title": "Polygon POL Price Analysis: Ex-MATIC Re-Rating Test | TECHi",
+      "url": "https://www.techi.com/polygon-pol-price-analysis-ex-matic-payments/",
+      "finalUrl": "https://www.techi.com/polygon-pol-price-analysis-ex-matic-payments/",
+      "status": 200,
+      "fetchedAt": "2026-12-27T10:49:12.448Z",
+      "extractor": "page-text-v1",
+      "sha256": "bc627a385b658bd86243abbbd6e14d6832755a82fb7bfb841a15c6ee18f0ff8c",
+      "bytes": 255458,
+      "quote": "Polygon's migration guide says the MATIC-to-POL migration operates at a 1:1 ratio",
+      "quoteSha256": "b5d0bd1162e50bbf0ada539fde4523e13c30eff53176803a418851f19d8eddda"
+    },
+    {
+      "id": "src-5",
+      "type": "url",
+      "title": "Investing in Polygon (POL) – Everything You Need to Know – Securities.io",
+      "url": "https://www.securities.io/investing-in-polygon/",
+      "finalUrl": "https://www.securities.io/investing-in-polygon/",
+      "status": 200,
+      "fetchedAt": "2026-12-27T10:49:11.994Z",
+      "extractor": "page-text-v1",
+      "sha256": "e7192dac6fe0d9916b825006aba8a1c85d859c3b518396e6e21db1cbf1c5b67d",
+      "bytes": 712434,
+      "quote": "Polygon PoS is a validator-secured sidechain rather than a ZK rollup despite common layer 2 labeling.",
+      "quoteSha256": "627caf67dcd0149bdb23aecdf6923cf007194d4ae6794cb152dd68fff0a73cbc"
+    },
+    {
+      "id": "src-6",
+      "type": "url",
+      "title": "Polygon (POL) | valu8.io",
+      "url": "https://valu8.io/crypto/POL",
+      "finalUrl": "https://valu8.io/crypto/POL",
+      "status": 200,
+      "fetchedAt": "2026-12-27T10:49:13.645Z",
+      "extractor": "page-text-v1",
+      "sha256": "fc569cf8f5a744b61d71b7795f8028a8746a8b41b764df96a4658f787fe3add2",
+      "bytes": 53635,
+      "quote": "while the operating data shows roughly $3.13B of stablecoins, 475K daily active addresses and 6.7M daily transactions against only about a $1.0B token market cap.",
+      "quoteSha256": "00c8864c35e8870da44e632fb5cbfca50d8ad20a572a193c65fa5b3279b7e57c"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-3594/blob/main/research/2026-12-27-polygon-pol.md",
+  "decidedBy": "agent"
+}
