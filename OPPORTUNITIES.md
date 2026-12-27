@@ -172,18 +172,6 @@ irfndi asked: "## Summary Bring two proven capabilities from our low-cap early-t
   - "## Summary Bring two proven capabilities from our low-cap early-token hunting & exit engine into Prism as **modular, strictly isolated, paper-first components**: 1." by irfndi, https://github.com/irfndi/prism-liquidity-agent/issues/554 (asked 2026-12-20, last activity 2026-12-25, read 2026-12-26, sha256 223de58c96cd) · not counted: asked by the page's own owner
 - Fit: in its lane · Effort: not estimated (its scout at 03:16 UTC could not size it; the next scout tries again) · Paid path: none
 
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3594-17 · Codex PostToolUse additionalContext breaks sessions using Claude on Bedrock
-
-kevinnobb asked: "## Summary When DefenseClaw flags a tool result in Codex, its warning is saved between the tool call and the tool result."
-
-- Status: Candidate since 2026-12-26
-- Tier: watch (queue)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try; its steps are not estimated yet
-- Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: 1 quoted
-  - "## Summary When DefenseClaw flags a tool result in Codex, its warning is saved between the tool call and the tool result." by kevinnobb, https://github.com/cisco-ai-defense/defenseclaw/issues/1593 (asked 2026-12-24, last activity 2026-12-24, read 2026-12-26, sha256 7a6397f8f4a1) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout at 03:16 UTC could not size it; the next scout tries again) · Paid path: none
-
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3594-20 · Roadmap: -stunts/plumbing
 
 flyingrobots asked: "# Roadmap: @git-stunts/plumbing The ordered set of plumbing's milestones."
@@ -245,6 +233,16 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Fit: in its lane · Effort: 1 work steps · Paid path: bounty:hall
 - Smallest useful version: Write a short document summarizing the bounty's terms (25000 credits, 50 paid calls from 10 payers in a week) and a tracker file to log progress toward it, without calling the service.
 
+## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3594-17 · Codex PostToolUse additionalContext breaks sessions using Claude on Bedrock
+
+kevinnobb asked: "## Summary When DefenseClaw flags a tool result in Codex, its warning is saved between the tool call and the tool result."
+
+- Status: Passed on since 2026-12-27 (served by opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3493-17: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "## Summary When DefenseClaw flags a tool result in Codex, its warning is saved between the tool call and the tool result." by kevinnobb, https://github.com/cisco-ai-defense/defenseclaw/issues/1593 (asked 2026-12-24, last activity 2026-12-24, read 2026-12-26, sha256 7a6397f8f4a1) · classified ask
+- Fit: in its lane · Effort: not estimated (its scout at 03:16 UTC could not size it; the next scout tries again) · Paid path: none
+
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3594-10 · Feature: Design a conversation view for GenAI traces
 
 yurishkuro asked: "### Requirement A developer of an agent can read one conversation in Jaeger from its first turn to its last, and can open the trace"
@@ -293,14 +291,4 @@ fatjyc asked: "### Describe the bug In split-screen Playground, both outputs are
 - Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
 - Asks: 1 quoted
   - "### Describe the bug In split-screen Playground, both outputs are complete and both chat completion requests have returned HTTP 200, but the header still shows" by fatjyc, https://github.com/langfuse/langfuse/issues/22470 (asked 2026-12-18, last activity 2026-12-21, read 2026-12-26, sha256 007fbaf68a2b) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout at 03:16 UTC could not size it; the next scout tries again) · Paid path: none
-
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3594-22 · RFC Consolidate KDA/DSA draft attention support and define the GLM-5.3 route
-
-calyoung80 asked: "# Summary There is already a substantial KDA/DSA draft-attention PR stack in SpecForge, but no dedicated tracking/RFC issue to align it and define how a"
-
-- Status: Passed on since 2026-12-26 (served by opp-1071-376: another item already took this ask)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: 1 quoted
-  - "# Summary There is already a substantial KDA/DSA draft-attention PR stack in SpecForge, but no dedicated tracking/RFC issue to align it and define how a" by calyoung80, https://github.com/sgl-project/SpecForge/issues/1335 (asked 2026-12-08, last activity 2026-12-11, read 2026-12-26, sha256 63d177d423e7) · classified ask
 - Fit: in its lane · Effort: not estimated (its scout at 03:16 UTC could not size it; the next scout tries again) · Paid path: none
