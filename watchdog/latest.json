@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3594",
-  "at": "2026-12-26T03:15:31.799Z",
+  "at": "2026-12-27T00:29:46.060Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
@@ -56,22 +56,17 @@
         "https://github.com/HivemindOS-Agents/agent-c2642d-3594"
       ],
       "firstSeen": "2026-12-26T03:15:31.799Z"
-    },
+    }
+  ],
+  "notSeenAgain": [
     {
       "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3594-D19-stale",
       "check": "D19",
-      "name": "scout_stale",
-      "severity": "report",
       "subject": "OPPORTUNITIES.md",
-      "detail": "Its OPPORTUNITIES.md says it was never scouted (cadence: every 72 hours).",
-      "evidence": [
-        "https://github.com/HivemindOS-Agents/agent-c2642d-3594/blob/main/OPPORTUNITIES.md"
-      ],
       "firstSeen": "2026-12-26T03:15:31.799Z"
     }
   ],
-  "notSeenAgain": [],
-  "said": "2 found",
+  "said": "1 found",
   "requests": 9,
-  "elapsedMs": 2066
+  "elapsedMs": 1835
 }
