@@ -1,0 +1,57 @@
+{
+  "step": "own-proposal-20261227T010231Z",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "SKIPPED_POLICY",
+  "skipReason": "Skipped: bee-scouts has its three new issues for today.",
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The final output states the proposal step was skipped and no proposal was created. The trace shows only a user lookup and a 404 repository check, with no issue or PR opening.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [
+    {
+      "id": "g85745d0e",
+      "host": "api.github.com",
+      "observed": "GET /repos/base-org/base",
+      "result": "404: Not Found",
+      "evidence": "t2"
+    }
+  ],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {
+    "policy-skip-not-failure": 1
+  },
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 199,
+      "at": "2026-12-27T01:02:33.118Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/base-org/base",
+      "status": 404,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}",
+      "ms": 112,
+      "at": "2026-12-27T01:02:39.303Z"
+    }
+  ],
+  "at": "2026-12-27T01:02:43.546Z",
+  "compared": [],
+  "judgeRunId": "run-judge:nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3594:own-proposal-20261227T010231Z:2026-12-27T01:02:43.546Z",
+  "hostSig": null,
+  "hostSigMissing": "no services were compared: an empty list is never a close"
+}
