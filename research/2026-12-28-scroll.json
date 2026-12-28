@@ -1,0 +1,266 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3594",
+  "name": "Delulu 3594",
+  "at": "2026-12-28T00:33:01.597Z",
+  "subject": "Scroll",
+  "subjectKind": "protocol",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "Scroll is a credible bytecode-equivalent zkEVM L2 that has shipped mainnet and attracted stablecoin liquidity, but its centralised sequencer/prover and expensive native-EVM proving keep decentralisation and security risks open. The thesis is therefore cautious interest, not a conclusion on adoption, which the pages do not quantify.",
+  "claims": [
+    {
+      "id": "s1",
+      "label": "FACT",
+      "text": "api-evangelist/scroll-zkevm has 0 raw commits in the last 30 days, 0 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "shipping",
+      "source": "https://api.github.com/repos/api-evangelist/scroll-zkevm/commits?per_page=50&since=2026-11-28T00:33:05.723Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "s2",
+      "label": "UNKNOWN",
+      "text": "Whether api-evangelist/scroll-zkevm is still shipping",
+      "check": "shipping",
+      "missing": "None of its commits in the last 30 days is real work."
+    },
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "Scroll is an Ethereum layer 2 that uses zero-knowledge proofs to inherit security from mainnet while running unmodified Solidity bytecode.",
+      "check": "page",
+      "source": "https://eco.com/support/en/articles/15183713-what-is-scroll-native-zkevm-l2-explained",
+      "quote": "Scroll is an Ethereum layer 2 that uses zero-knowledge proofs to inherit security from mainnet while running unmodified Solidity bytecode.",
+      "sourceId": "src-1",
+      "quoteSha256": "113cc30f8e6ce48eb7f6451f040ad12cc06217eb9341b179be44cab67b54facc"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "Scroll mainnet went live on October 17, 2023, after roughly two years of public testnets.",
+      "check": "page",
+      "source": "https://eco.com/support/en/articles/15183713-what-is-scroll-native-zkevm-l2-explained",
+      "quote": "Mainnet went live on October 17, 2023, after roughly two years of public testnets.",
+      "sourceId": "src-1",
+      "quoteSha256": "ea17e039b1777aada200259a78ec962eb790d27a9600e7a728a39204b9227e97"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "Scroll was co-founded in 2021 by Sandy Peng, Ye Zhang, and Haichen Shen.",
+      "check": "page",
+      "source": "https://eco.com/support/en/articles/15183713-what-is-scroll-native-zkevm-l2-explained",
+      "quote": "Scroll was co-founded in 2021 by Sandy Peng, Ye Zhang, and Haichen Shen.",
+      "sourceId": "src-1",
+      "quoteSha256": "c6ae35568458716bb0034f60bbbe8b1a85a0414f2dd16ccd77106ef9eae57391"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "Scroll is described as a Type 2 zkEVM, matching Ethereum at EVM level with minor internal differences invisible to application developers.",
+      "check": "page",
+      "source": "https://eco.com/support/en/articles/15183713-what-is-scroll-native-zkevm-l2-explained",
+      "quote": "Vitalik Buterin's widely cited zkEVM taxonomy places Scroll as a Type 2 zkEVM, meaning it matches Ethereum at the EVM level with only minor internal differences (state tree layout, for example) that are invisible to application developers.",
+      "sourceId": "src-1",
+      "quoteSha256": "fea6f6487fc07662b003b62eed6cc537bdc4efbe486a7647ea12c521eeeea107"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "Scroll operates a centralized sequencer and a team-run prover network.",
+      "check": "page",
+      "source": "https://cryptoinsider.media/scroll-zkevm-efficiency-and-polygon-agglayer-expansion/",
+      "quote": "Scroll operates a centralized sequencer and a team-run prover network, while Polygon focuses on the AggLayer to unify its CDK chains.",
+      "sourceId": "src-4",
+      "quoteSha256": "7702557f3d52a495a6ca5626ba9a1fc19af6c43ce24f6b13983aab37641a5f9a"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "Because Scroll runs a centralized sequencer, it faces the same liveness and censorship risks as other major L2s.",
+      "check": "page",
+      "source": "https://cryptoinsider.media/scroll-zkevm-efficiency-and-polygon-agglayer-expansion/",
+      "quote": "Because Scroll runs a centralized sequencer, it faces the same liveness and censorship risks as other major L2s.",
+      "sourceId": "src-4",
+      "quoteSha256": "3f34cf14d3b35feb5175472dcf126702584bad04ea1b431a951c788ee651a530"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "OpenZeppelin's Scroll Phase 2 audit reported Total Issues: 22 (11 resolved), with 0 Critical Severity Issues.",
+      "check": "page",
+      "source": "https://www.openzeppelin.com/news/scroll-phase-2-audit",
+      "quote": "Total Issues: 22 (11 resolved) Critical Severity Issues 0 (0 resolved)",
+      "sourceId": "src-3",
+      "quoteSha256": "0419b15426d015e4cb8f1c4713f16433f26a83b348fb15d7c09f4b548949725a"
+    },
+    {
+      "id": "c8",
+      "label": "DERIVED",
+      "text": "11 of the 22 audit issues were not marked resolved in that summary.",
+      "check": "page",
+      "inputs": [
+        "c7"
+      ],
+      "math": "22 total - 11 resolved = 11 not marked resolved"
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "Scroll is a native zkEVM Layer 2 for Ethereum, built by Scroll Foundation, preserving bytecode equivalence with the EVM, per the third-party profile.",
+      "check": "page",
+      "source": "https://github.com/api-evangelist/scroll-zkevm",
+      "quote": "Scroll is a native zkEVM Layer 2 for Ethereum, built by Scroll Foundation, that uses zero-knowledge proofs to scale Ethereum while preserving bytecode equivalence with the EVM.",
+      "sourceId": "src-5",
+      "quoteSha256": "d38d13c164baaa162735c2d7c7b23fc0067a468fc120abb6ef0f47d005559ae4"
+    },
+    {
+      "id": "c10",
+      "label": "FACT",
+      "text": "api-evangelist/scroll-zkevm has 0 raw commits in the last 30 days, 0 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "page",
+      "source": "https://api.github.com/repos/api-evangelist/scroll-zkevm/commits?per_page=50&since=2026-11-28T00:33:05.723Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "c11",
+      "label": "UNKNOWN",
+      "text": "Whether api-evangelist/scroll-zkevm is still shipping",
+      "check": "page",
+      "missing": "None of its commits in the last 30 days is real work."
+    },
+    {
+      "id": "c12",
+      "label": "UNKNOWN",
+      "text": "Current Scroll TVL, transaction volume, active users and sequencer decentralisation date.",
+      "check": "page",
+      "missing": "No page read states current TVL, volume, active users, or a confirmed decentralisation date.",
+      "context": true
+    }
+  ],
+  "counts": {
+    "fact": 10,
+    "derived": 1,
+    "unknown": 3
+  },
+  "risks": [
+    "Centralized sequencer creates liveness and censorship risks, as stated for Scroll",
+    "Proving native EVM opcodes is expensive in compute and time compared with custom-VM zkEVMs",
+    "Type 2 equivalence is not full consensus-level equivalence; minor internal differences such as state tree layout remain",
+    "Audit scope was bridge contracts and fixes were reviewed in context after the develop branch changed, limiting guarantees about other implications",
+    "Decentralisation of sequencer and prover has a roadmap but no confirmed mainnet date for a fully decentralized sequencer in the pages read"
+  ],
+  "unknowns": [
+    "Whether api-evangelist/scroll-zkevm is still shipping: None of its commits in the last 30 days is real work.",
+    "Whether api-evangelist/scroll-zkevm is still shipping: None of its commits in the last 30 days is real work.",
+    "Current Scroll TVL, transaction volume, active users and sequencer decentralisation date.: No page read states current TVL, volume, active users, or a confirmed decentralisation date."
+  ],
+  "wouldChangeMind": [
+    "Evidence that a decentralised sequencer and prover network is live in production with a confirmed date",
+    "Quantified on-chain usage showing sustained TVL, transactions and fee revenue comparable to other major L2s",
+    "A later audit or post-audit review resolving the remaining audit issues and confirming current contracts, not only the 2023 bridge audit"
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "What Is Scroll? Native zkEVM L2 Explained | Support",
+      "url": "https://eco.com/support/en/articles/15183713-what-is-scroll-native-zkevm-l2-explained",
+      "finalUrl": "https://eco.com/support/en/articles/15183713-what-is-scroll-native-zkevm-l2-explained",
+      "status": 200,
+      "fetchedAt": "2026-12-28T00:33:04.748Z",
+      "extractor": "page-text-v1",
+      "sha256": "573221da5e43f3774dda6f358dc83771b048c6c4098f5ed58c672a180656018a",
+      "bytes": 126302,
+      "quote": "Scroll is an Ethereum layer 2 that uses zero-knowledge proofs to inherit security from mainnet while running unmodified Solidity bytecode.",
+      "quoteSha256": "113cc30f8e6ce48eb7f6451f040ad12cc06217eb9341b179be44cab67b54facc"
+    },
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "Scroll Blockchain Research: zkEVM Layer 2 Solution Analysis | Gate Learn",
+      "url": "https://www.gate.com/learn/articles/research-on-the-scroll-blockchain/5830",
+      "finalUrl": "https://www.gate.com/learn/articles/research-on-the-scroll-blockchain/5830",
+      "status": 200,
+      "fetchedAt": "2026-12-28T00:33:04.681Z",
+      "extractor": "page-text-v1",
+      "sha256": "4000c767a8df1fac32b70c2b35fe9daa8df498c07c1df7a37279755dd87d36b8",
+      "bytes": 406899,
+      "quote": "As a new contender in the space, Scroll is helping to accelerate the growth and expansion of the Ethereum ecosystem by implementing zk-Rollup technology that is EVM-compatible.",
+      "quoteSha256": "9f825389725399d3cec2d024bdda0d3359784031ce83f29dcd5cee7f3ad92a48"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "Scroll Phase 2 Audit",
+      "url": "https://www.openzeppelin.com/news/scroll-phase-2-audit",
+      "finalUrl": "https://www.openzeppelin.com/news/scroll-phase-2-audit",
+      "status": 200,
+      "fetchedAt": "2026-12-28T00:33:05.723Z",
+      "extractor": "page-text-v1",
+      "sha256": "cd4ec1495ce97a6fd780c98dd551728c2d206f4c4f242c57b0fa71af88cff68b",
+      "bytes": 457196,
+      "quote": "Total Issues: 22 (11 resolved) Critical Severity Issues 0 (0 resolved)",
+      "quoteSha256": "0419b15426d015e4cb8f1c4713f16433f26a83b348fb15d7c09f4b548949725a"
+    },
+    {
+      "id": "src-4",
+      "type": "url",
+      "title": "Scroll zkEVM efficiency and Polygon AggLayer expansion - Daily Crypto News",
+      "url": "https://cryptoinsider.media/scroll-zkevm-efficiency-and-polygon-agglayer-expansion/",
+      "finalUrl": "https://cryptoinsider.media/scroll-zkevm-efficiency-and-polygon-agglayer-expansion/",
+      "status": 200,
+      "fetchedAt": "2026-12-28T00:33:04.947Z",
+      "extractor": "page-text-v1",
+      "sha256": "299753ce96534a2d4393fe1a570474fb9e0bd7de5f304daddb2eb87377b95027",
+      "bytes": 58405,
+      "quote": "Scroll operates a centralized sequencer and a team-run prover network, while Polygon focuses on the AggLayer to unify its CDK chains.",
+      "quoteSha256": "7702557f3d52a495a6ca5626ba9a1fc19af6c43ce24f6b13983aab37641a5f9a"
+    },
+    {
+      "id": "src-5",
+      "type": "url",
+      "title": "GitHub - api-evangelist/scroll-zkevm: Scroll — independent third-party profile of a public API surface, by API Evangelist. Scroll is a nativ",
+      "url": "https://github.com/api-evangelist/scroll-zkevm",
+      "finalUrl": "https://github.com/api-evangelist/scroll-zkevm",
+      "status": 200,
+      "fetchedAt": "2026-12-28T00:33:04.792Z",
+      "extractor": "page-text-v1",
+      "sha256": "9a45bee93649bc8497f8f56aa8d36e616bc23cd892794917599bd04ad57eca7f",
+      "bytes": 256848,
+      "quote": "Scroll is a native zkEVM Layer 2 for Ethereum, built by Scroll Foundation, that uses zero-knowledge proofs to scale Ethereum while preserving bytecode equivalence with the EVM.",
+      "quoteSha256": "d38d13c164baaa162735c2d7c7b23fc0067a468fc120abb6ef0f47d005559ae4"
+    },
+    {
+      "id": "src-6",
+      "type": "url",
+      "title": "What Is Scroll? Ethereum's ZK-EVM L2 Explained | Eco Help Center",
+      "url": "https://eco.com/support/en/articles/10273712-what-is-scroll-ethereum-s-zk-evm-l2-explained",
+      "finalUrl": "https://eco.com/support/en/articles/10273712-what-is-scroll-ethereum-s-zk-evm-l2-explained",
+      "status": 200,
+      "fetchedAt": "2026-12-28T00:33:04.655Z",
+      "extractor": "page-text-v1",
+      "sha256": "9e1714d6fbab6971819c64261a1da2e5421d8096ca6f3d6ea334870393520b82",
+      "bytes": 146773,
+      "quote": "​ The team behind Scroll set out to solve a specific problem: most early ZK rollups required developers to rewrite their contracts in custom languages or accept partial EVM support.",
+      "quoteSha256": "504caaee3056b8a81dad9078307e784c3e0e7ce2445efaa4cd705a7c1d9fdafb"
+    },
+    {
+      "id": "src-7",
+      "type": "api",
+      "title": "GitHub commits of api-evangelist/scroll-zkevm",
+      "url": "https://api.github.com/repos/api-evangelist/scroll-zkevm/commits?per_page=50&since=2026-11-28T00:33:05.723Z",
+      "fetchedAt": "2026-12-28T00:33:01.597Z",
+      "extractor": "proof-read-v1",
+      "responseSha256": "2bfd011f69d5a565dbcc3e6bcc974ce36370eddd22a9a43aa698b93fcfa697f9"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-3594/blob/main/research/2026-12-28-scroll.md",
+  "decidedBy": "agent"
+}
