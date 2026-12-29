@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3594",
-  "at": "2026-12-28T00:00:06.181Z",
+  "at": "2026-12-29T00:00:29.391Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
@@ -56,25 +56,17 @@
         "https://github.com/HivemindOS-Agents/agent-c2642d-3594"
       ],
       "firstSeen": "2026-12-26T03:15:31.799Z"
-    },
+    }
+  ],
+  "notSeenAgain": [
     {
       "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3594-D28-2026-12-26",
       "check": "D28",
-      "name": "steering_read_unverified",
-      "severity": "report",
       "subject": "logs/memory-reads/2026-12-26.jsonl",
-      "detail": "It planned steps on 2026-12-26 with a playbook, and no read verdict for that day is in logs/memory-reads/.",
-      "evidence": [
-        "step 2026-12-26T16:49Z",
-        "step 2026-12-26T16:50Z",
-        "step 2026-12-26T16:50Z",
-        "step 2026-12-26T22:52Z"
-      ],
       "firstSeen": "2026-12-28T00:00:06.181Z"
     }
   ],
-  "notSeenAgain": [],
-  "said": "2 found",
+  "said": "1 found",
   "requests": 10,
-  "elapsedMs": 2905
+  "elapsedMs": 2561
 }
