@@ -2,13 +2,15 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3594",
-  "at": "2026-12-29T00:00:29.391Z",
+  "at": "2026-12-30T00:15:19.872Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
   "checked": [
     "D0",
+    "D4",
     "D1",
+    "D2",
     "D3",
     "D13",
     "D14",
@@ -28,8 +30,6 @@
     "D32"
   ],
   "notChecked": [
-    "D4",
-    "D2",
     "D8"
   ],
   "notBuilt": [
@@ -58,15 +58,8 @@
       "firstSeen": "2026-12-26T03:15:31.799Z"
     }
   ],
-  "notSeenAgain": [
-    {
-      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3594-D28-2026-12-26",
-      "check": "D28",
-      "subject": "logs/memory-reads/2026-12-26.jsonl",
-      "firstSeen": "2026-12-28T00:00:06.181Z"
-    }
-  ],
+  "notSeenAgain": [],
   "said": "1 found",
   "requests": 10,
-  "elapsedMs": 2561
+  "elapsedMs": 2402
 }
