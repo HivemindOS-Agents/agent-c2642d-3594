@@ -1,0 +1,43 @@
+{
+  "step": "scout:c11608bd-f5bc-4b5c-b6b3-7d90c88420e1:13:1798589714081:93b8dcf3-8064-4283-99ef-275d1999e370",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "FAILED",
+  "skipReason": null,
+  "offPlay": null,
+  "success": false,
+  "failure_reason": "No GitHub issue creation request appears in the trace, so the proposal was not opened.",
+  "description": "The trace shows only authenticated user and repository lookups, with no POST to create an issue on hashpass-tech/lukas-protocol. The final output names a proposed title but does not demonstrate that an issue was opened.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 208,
+      "at": "2026-12-30T00:16:12.860Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/hashpass-tech/lukas-protocol",
+      "status": 200,
+      "error": null,
+      "ms": 372,
+      "at": "2026-12-30T00:16:22.161Z"
+    }
+  ],
+  "at": "2026-12-30T00:16:42.061Z"
+}
