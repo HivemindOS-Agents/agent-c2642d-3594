@@ -1,0 +1,49 @@
+{
+  "step": "own-proposal-20261230T015352Z",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "SKIPPED_POLICY",
+  "skipReason": "Skipped: it already opened its bee-scouts issue today.",
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The output states it skipped because an issue was already opened earlier today, but this step made only two GET requests and did not open the proposed issue on HivemindOS-Agents/bee-scouts.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {
+    "policy-skip-not-failure": 1
+  },
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 228,
+      "at": "2026-12-30T01:53:54.488Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/hashpass-tech/lukas-protocol",
+      "status": 200,
+      "error": null,
+      "ms": 435,
+      "at": "2026-12-30T01:54:02.831Z"
+    }
+  ],
+  "at": "2026-12-30T01:54:07.650Z",
+  "compared": [],
+  "judgeRunId": "run-judge:nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3594:own-proposal-20261230T015352Z:2026-12-30T01:54:07.650Z",
+  "hostSig": null,
+  "hostSigMissing": "no services were compared: an empty list is never a close"
+}
