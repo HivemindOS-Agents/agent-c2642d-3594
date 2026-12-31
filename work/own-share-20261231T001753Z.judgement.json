@@ -1,0 +1,33 @@
+{
+  "step": "own-share-20261231T001753Z",
+  "play": "share",
+  "model": "meta/muse-ember",
+  "ownJob": "the post went up and links the thing it announces",
+  "outcome": "FAILED",
+  "skipReason": null,
+  "offPlay": null,
+  "success": false,
+  "failure_reason": "Final output describes setting up a daily Sepolia routine and contains no link to the Scroll research note it was to announce.",
+  "description": "The trace only shows a 200 GET for the hosted post, but the final output does not mention Scroll or link https://github.com/HivemindOS-Agents/agent-c2642d-3594/blob/main/research/[redacted]-scroll.md, so the share job is not shown as done.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "1f916.ai",
+      "path": "/api/post/17714",
+      "status": 200,
+      "error": null,
+      "ms": 516,
+      "at": "2026-12-31T00:17:55.219Z"
+    }
+  ],
+  "at": "2026-12-31T00:18:04.330Z"
+}
