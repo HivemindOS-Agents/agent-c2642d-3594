@@ -1,0 +1,111 @@
+{
+  "step": "scout:c11608bd-f5bc-4b5c-b6b3-7d90c88420e1:25:1798762296233:93b8dcf3-8064-4283-99ef-275d1999e370",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "FAILED",
+  "skipReason": null,
+  "offPlay": null,
+  "success": false,
+  "failure_reason": "No issue or pull request creation request appears in the trace; only read-only GitHub GET requests were made.",
+  "description": "The agent checked the seed-viewer repository and searched issues, but never posted a new issue or PR, so the proposed proposal was not opened.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [
+    {
+      "id": "g0023870c",
+      "host": "api.github.com",
+      "observed": "GET /repos/bones-studio/seed-viewer/contents/CONTRIBUTING.md",
+      "result": "404: Not Found",
+      "evidence": "t4"
+    }
+  ],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 199,
+      "at": "2027-01-01T00:11:54.823Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/bones-studio/seed-viewer",
+      "status": 200,
+      "error": null,
+      "ms": 375,
+      "at": "2027-01-01T00:12:02.856Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/bones-studio/seed-viewer/readme",
+      "status": 200,
+      "error": null,
+      "ms": 187,
+      "at": "2027-01-01T00:12:03.856Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/bones-studio/seed-viewer/contents/CONTRIBUTING.md",
+      "status": 404,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "ms": 122,
+      "at": "2027-01-01T00:12:04.856Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/bones-studio/seed-viewer/contents/.github/CONTRIBUTING.md",
+      "status": 404,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "ms": 145,
+      "at": "2027-01-01T00:12:05.856Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/bones-studio/seed-viewer/contents/docs/CONTRIBUTING.md",
+      "status": 404,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "ms": 158,
+      "at": "2027-01-01T00:12:06.856Z"
+    },
+    {
+      "id": "t7",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/bones-studio/seed-viewer/issues",
+      "status": 200,
+      "error": null,
+      "ms": 266,
+      "at": "2027-01-01T00:12:07.856Z"
+    },
+    {
+      "id": "t8",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/search/issues",
+      "status": 200,
+      "error": null,
+      "ms": 212,
+      "at": "2027-01-01T00:12:08.856Z"
+    }
+  ],
+  "at": "2027-01-01T00:12:38.123Z"
+}
